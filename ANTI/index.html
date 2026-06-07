@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Coursify - Online Ta'lim Platformasi</title>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+<!-- ===== NAVBAR ===== -->
+<nav class="navbar" id="navbar">
+  <a href="#" class="logo">Course<span>ify</span> <span class="logo-dot"></span></a>
+  <ul class="nav-links">
+    <li><a href="#courses">Kurslar</a></li>
+    <li><a href="#webinar">Webinar</a></li>
+    <li><a href="#pricing">Narxlar</a></li>
+    <li><a href="#app">Ilova</a></li>
+    <li><a href="#about">Haqida</a></li>
+    <li><a href="#contact">Aloqa</a></li>
+  </ul>
+  <div class="nav-actions">
+    <button class="btn-ghost">Kirish</button>
+    <button class="btn-primary">Ro'yxatdan o'tish</button>
+  </div>
+</nav>
+
+<!-- ===== HERO ===== -->
+<section class="hero" id="home">
+  <div class="hero-bg-grid"></div>
+  <div class="hero-orbs">
+    <div class="orb orb1"></div>
+    <div class="orb orb2"></div>
+    <div class="orb orb3"></div>
+  </div>
+
+  <div class="hero-left">
+    <div class="hero-badge">
+      <span class="dot"></span>
+      Yangi kurslar qo'shildi — 2026
+    </div>
+    <h1 class="hero-title">
+      <span class="gradient-text">Ko'nikmalaringizni</span><br>
+      Rivojlantiring va<br>
+      <span class="highlight">Karyerangizni</span> Quring
+    </h1>
+    <p class="hero-sub">
+      Dunyoning eng yaxshi o'qituvchilari bilan birga o'rganing.
+      Istalgan vaqt, istalgan joydan. Sertifikat oling va ish toping.
+    </p>
+    <div class="search-wrap">
+      <input type="text" placeholder="Qaysi kursni qidiraysiz? (React, Python, Design...)">
+      <button><span class="search-icon">🔍</span> Qidirish</button>
+    </div>
+    <div class="popular-tags">
+      <span class="tags-label">Mashhur:</span>
+      <span class="tag">Digital Marketing</span>
+      <span class="tag">UI/UX Design</span>
+      <span class="tag">React.js</span>
+      <span class="tag">Python</span>
+      <span class="tag">Data Science</span>
+    </div>
+    <div class="hero-stats">
+      <div class="stat-item">
+        <span class="stat-num">50<em>K+</em></span>
+        <span class="stat-lbl">Talabalar</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-num">200<em>+</em></span>
+        <span class="stat-lbl">Kurslar</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-num">98<em>%</em></span>
+        <span class="stat-lbl">Mamnunlik</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-right">
+    <div class="hero-img-container">
+      <div class="hero-img-bg">
+        <div class="hero-person">👩‍💻</div>
+      </div>
+
+      <div class="badge-float bf1">
+        <div class="bf-icon">👥</div>
+        <div class="bf-val"><em>+</em>1,250</div>
+        <div class="bf-label">Bugungi talabalar</div>
+      </div>
+
+      <div class="badge-float bf2">
+        <div class="bf-avatar-row">
+          <div class="bf-avatar">A</div>
+          <div class="bf-info">
+            <div class="bf-name">Alisher K.</div>
+            <div class="bf-status">✓ Python tugatdi</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="badge-float bf3">
+        <div class="rating-stars">★★★★★</div>
+        <div class="bf-val">4.9</div>
+        <div class="rating-num">2,140 baho</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FEATURES STRIP ===== -->
+<div class="features-strip">
+  <div class="feat-item">
+    <div class="feat-icon-wrap">🏆</div>
+    <div>
+      <div class="feat-title">Sertifikat oling</div>
+      <div class="feat-sub">Tan olingan sertifikatlar</div>
+    </div>
+  </div>
+  <div class="feat-item">
+    <div class="feat-icon-wrap">👨‍🏫</div>
+    <div>
+      <div class="feat-title">Expert Mentorlar</div>
+      <div class="feat-sub">Soha mutaxassislari</div>
+    </div>
+  </div>
+  <div class="feat-item">
+    <div class="feat-icon-wrap">📱</div>
+    <div>
+      <div class="feat-title">Istalgan Qurilmada</div>
+      <div class="feat-sub">Mobil va Desktop</div>
+    </div>
+  </div>
+  <div class="feat-item">
+    <div class="feat-icon-wrap">♾️</div>
+    <div>
+      <div class="feat-title">Umrbod Kirish</div>
+      <div class="feat-sub">Bir marta to'lang</div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== COURSES ===== -->
+<section class="section courses-section" id="courses">
+  <div class="section-header">
+    <div>
+      <span class="section-tag">Kurslarimiz</span>
+      <h2 class="section-title">Nima O'rganmoqchisiz?</h2>
+      <p class="section-sub">Eng mashhur kategoriyalardan o'zingizga mos kursni tanlang</p>
+    </div>
+    <button class="btn-outline-red">Barcha kurslar →</button>
+  </div>
+
+  <div class="courses-grid">
+    <!-- Card 1 -->
+    <div class="course-card">
+      <div class="course-thumb thumb-dm">
+        📊
+        <span class="level-badge level-beg">Boshlang'ich</span>
+        <div class="wishlist-btn" onclick="this.classList.toggle('active')">♡</div>
+      </div>
+      <div class="course-body">
+        <div class="course-cat">Marketing</div>
+        <div class="course-name">Digital Marketing & SMM Professional</div>
+        <div class="course-rating-row">
+          <span class="course-stars">★★★★★</span>
+          <span class="course-rval">4.9</span>
+          <span class="course-rcount">(2,140)</span>
+        </div>
+        <div class="course-meta-row">
+          <span class="course-meta-item"><span class="ico">📹</span> 42 dars</span>
+          <span class="course-meta-item"><span class="ico">⏱️</span> 18 soat</span>
+        </div>
+        <div class="course-author-row">
+          <div class="author-av">JM</div>
+          <span class="author-name">John Miller</span>
+        </div>
+      </div>
+      <div class="course-footer">
+        <div><span class="price">$49</span><span class="price-old">$99</span></div>
+        <button class="enroll-btn" onclick="enrollClick(this)">Qo'shilish</button>
+      </div>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="course-card">
+      <div class="course-thumb thumb-di">
+        🎨
+        <span class="level-badge level-mid">O'rta daraja</span>
+        <div class="wishlist-btn" onclick="this.classList.toggle('active')">♡</div>
+      </div>
+      <div class="course-body">
+        <div class="course-cat">Dizayn</div>
+        <div class="course-name">Figma bilan UI/UX Dizayn Masterclass</div>
+        <div class="course-rating-row">
+          <span class="course-stars">★★★★★</span>
+          <span class="course-rval">4.8</span>
+          <span class="course-rcount">(1,876)</span>
+        </div>
+        <div class="course-meta-row">
+          <span class="course-meta-item"><span class="ico">📹</span> 56 dars</span>
+          <span class="course-meta-item"><span class="ico">⏱️</span> 24 soat</span>
+        </div>
+        <div class="course-author-row">
+          <div class="author-av" style="background:#7c3aed">SK</div>
+          <span class="author-name">Sarah Kim</span>
+        </div>
+      </div>
+      <div class="course-footer">
+        <div><span class="price">$59</span><span class="price-old">$119</span></div>
+        <button class="enroll-btn" onclick="enrollClick(this)">Qo'shilish</button>
+      </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="course-card">
+      <div class="course-thumb thumb-hw">
+        💻
+        <span class="level-badge level-beg">Barcha darajalar</span>
+        <div class="wishlist-btn" onclick="this.classList.toggle('active')">♡</div>
+      </div>
+      <div class="course-body">
+        <div class="course-cat">Dasturlash</div>
+        <div class="course-name">HTML, CSS va JavaScript To'liq Kurs</div>
+        <div class="course-rating-row">
+          <span class="course-stars">★★★★☆</span>
+          <span class="course-rval">4.7</span>
+          <span class="course-rcount">(3,214)</span>
+        </div>
+        <div class="course-meta-row">
+          <span class="course-meta-item"><span class="ico">📹</span> 68 dars</span>
+          <span class="course-meta-item"><span class="ico">⏱️</span> 30 soat</span>
+        </div>
+        <div class="course-author-row">
+          <div class="author-av" style="background:#0ea5e9">AM</div>
+          <span class="author-name">Alex Moore</span>
+        </div>
+      </div>
+      <div class="course-footer">
+        <div><span class="price">$39</span><span class="price-old">$79</span></div>
+        <button class="enroll-btn" onclick="enrollClick(this)">Qo'shilish</button>
+      </div>
+    </div>
+
+    <!-- Card 4 -->
+    <div class="course-card">
+      <div class="course-thumb thumb-an">
+        📱
+        <span class="level-badge level-adv">Ilg'or</span>
+        <div class="wishlist-btn" onclick="this.classList.toggle('active')">♡</div>
+      </div>
+      <div class="course-body">
+        <div class="course-cat">Mobil Dasturlash</div>
+        <div class="course-name">Android App Development with Kotlin</div>
+        <div class="course-rating-row">
+          <span class="course-stars">★★★★★</span>
+          <span class="course-rval">4.9</span>
+          <span class="course-rcount">(987)</span>
+        </div>
+        <div class="course-meta-row">
+          <span class="course-meta-item"><span class="ico">📹</span> 74 dars</span>
+          <span class="course-meta-item"><span class="ico">⏱️</span> 36 soat</span>
+        </div>
+        <div class="course-author-row">
+          <div class="author-av" style="background:#f59e0b">RJ</div>
+          <span class="author-name">Ryan Johnson</span>
+        </div>
+      </div>
+      <div class="course-footer">
+        <div><span class="price">$79</span><span class="price-old">$149</span></div>
+        <button class="enroll-btn" onclick="enrollClick(this)">Qo'shilish</button>
+      </div>
+    </div>
+
+    <!-- Card 5 -->
+    <div class="course-card">
+      <div class="course-thumb thumb-py">
+        🐍
+        <span class="level-badge level-beg">Boshlang'ich</span>
+        <div class="wishlist-btn" onclick="this.classList.toggle('active')">♡</div>
+      </div>
+      <div class="course-body">
+        <div class="course-cat">Dasturlash</div>
+        <div class="course-name">Python Dasturlash — Noldan Professional</div>
+        <div class="course-rating-row">
+          <span class="course-stars">★★★★★</span>
+          <span class="course-rval">4.9</span>
+          <span class="course-rcount">(4,521)</span>
+        </div>
+        <div class="course-meta-row">
+          <span class="course-meta-item"><span class="ico">📹</span> 88 dars</span>
+          <span class="course-meta-item"><span class="ico">⏱️</span> 40 soat</span>
+        </div>
+        <div class="course-author-row">
+          <div class="author-av" style="background:#22c55e">GP</div>
+          <span class="author-name">Guido P.</span>
+        </div>
+      </div>
+      <div class="course-footer">
+        <div><span class="price">$45</span><span class="price-old">$89</span></div>
+        <button class="enroll-btn" onclick="enrollClick(this)">Qo'shilish</button>
+      </div>
+    </div>
+
+    <!-- Card 6 -->
+    <div class="course-card">
+      <div class="course-thumb thumb-ds">
+        📊
+        <span class="level-badge level-mid">O'rta</span>
+        <div class="wishlist-btn" onclick="this.classList.toggle('active')">♡</div>
+      </div>
+      <div class="course-body">
+        <div class="course-cat">Data Science</div>
+        <div class="course-name">Machine Learning va Data Science bilan</div>
+        <div class="course-rating-row">
+          <span class="course-stars">★★★★★</span>
+          <span class="course-rval">4.8</span>
+          <span class="course-rcount">(2,310)</span>
+        </div>
+        <div class="course-meta-row">
+          <span class="course-meta-item"><span class="ico">📹</span> 92 dars</span>
+          <span class="course-meta-item"><span class="ico">⏱️</span> 45 soat</span>
+        </div>
+        <div class="course-author-row">
+          <div class="author-av" style="background:#a855f7">LN</div>
+          <span class="author-name">Lisa Nguyen</span>
+        </div>
+      </div>
+      <div class="course-footer">
+        <div><span class="price">$89</span><span class="price-old">$179</span></div>
+        <button class="enroll-btn" onclick="enrollClick(this)">Qo'shilish</button>
+      </div>
+    </div>
+
+    <!-- Card 7 -->
+    <div class="course-card">
+      <div class="course-thumb thumb-label">
+        ☁️
+        <span class="level-badge level-adv">Ilg'or</span>
+        <div class="wishlist-btn" onclick="this.classList.toggle('active')">♡</div>
+      </div>
+      <div class="course-body">
+        <div class="course-cat">Cloud</div>
+        <div class="course-name">AWS Cloud Practitioner & Solutions Architect</div>
+        <div class="course-rating-row">
+          <span class="course-stars">★★★★☆</span>
+          <span class="course-rval">4.6</span>
+          <span class="course-rcount">(1,102)</span>
+        </div>
+        <div class="course-meta-row">
+          <span class="course-meta-item"><span class="ico">📹</span> 60 dars</span>
+          <span class="course-meta-item"><span class="ico">⏱️</span> 28 soat</span>
+        </div>
+        <div class="course-author-row">
+          <div class="author-av" style="background:#f97316">TW</div>
+          <span class="author-name">Tom Wilson</span>
+        </div>
+      </div>
+      <div class="course-footer">
+        <div><span class="price">$99</span><span class="price-old">$199</span></div>
+        <button class="enroll-btn" onclick="enrollClick(this)">Qo'shilish</button>
+      </div>
+    </div>
+
+    <!-- Card 8 -->
+    <div class="course-card">
+      <div class="course-thumb thumb-di" style="background:linear-gradient(135deg,#1a1030,#0d1929)">
+        🎬
+        <span class="level-badge level-beg">Boshlang'ich</span>
+        <div class="wishlist-btn" onclick="this.classList.toggle('active')">♡</div>
+      </div>
+      <div class="course-body">
+        <div class="course-cat">Video Editing</div>
+        <div class="course-name">Adobe Premiere Pro — Video Montaj Kursi</div>
+        <div class="course-rating-row">
+          <span class="course-stars">★★★★★</span>
+          <span class="course-rval">4.9</span>
+          <span class="course-rcount">(1,450)</span>
+        </div>
+        <div class="course-meta-row">
+          <span class="course-meta-item"><span class="ico">📹</span> 50 dars</span>
+          <span class="course-meta-item"><span class="ico">⏱️</span> 22 soat</span>
+        </div>
+        <div class="course-author-row">
+          <div class="author-av" style="background:#e11d48">MP</div>
+          <span class="author-name">Maria Park</span>
+        </div>
+      </div>
+      <div class="course-footer">
+        <div><span class="price">$55</span><span class="price-old">$109</span></div>
+        <button class="enroll-btn" onclick="enrollClick(this)">Qo'shilish</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="load-more">
+    <button class="btn-outline-red" style="font-size:15px; padding:14px 44px;">Ko'proq Kurslar Ko'rish</button>
+  </div>
+</section>
+
+<!-- ===== WEBINAR / VIDEO ===== -->
+<div class="webinar-section" id="webinar">
+  <span class="section-tag">Live Webinar</span>
+  <h2 class="section-title">Onlayn Vebinarlarimizga<br>Qo'shiling</h2>
+  <p class="section-sub" style="margin: 0 auto 40px; max-width: 480px;">Har hafta yangi mavzular bo'yicha bepul jonli vebinarlar o'tkazamiz</p>
+
+  <div class="video-container">
+    <div class="video-thumb">🎬</div>
+    <div class="play-ring" id="playBtn"></div>
+  </div>
+
+  <div class="video-duration-bar">
+    <span class="vd-title">🎯 Portfolio Yaratish — Dars 1</span>
+    <div class="vd-progress">
+      <div class="vd-bar" onclick="seekVideo(event, this)">
+        <div class="vd-fill" id="vidFill"></div>
+      </div>
+    </div>
+    <span class="vd-time" id="vidTime">12:45 / 36:20</span>
+    <div class="vd-controls">
+      <span title="Oldingisi">⏮</span>
+      <span title="O'ynat/To'xtat" id="playIcon" onclick="togglePlay()">⏸</span>
+      <span title="Keyingisi">⏭</span>
+      <span title="To'liq ekran">⛶</span>
+    </div>
+  </div>
+</div>
+
+<!-- ===== PRICING ===== -->
+<section class="pricing-section" id="pricing">
+  <span class="section-tag">Narxlar</span>
+  <h2 class="section-title">Sizga Mos Rejani Tanlang</h2>
+  <p class="section-sub" style="margin: 0 auto 36px; max-width: 460px;">Barcha rejalar uchun 7 kunlik bepul sinov muddati mavjud</p>
+
+  <div class="pricing-toggle">
+    <button class="ptog on" id="mBtn" onclick="setPricing('monthly')">Oylik</button>
+    <button class="ptog" id="aBtn" onclick="setPricing('annual')">Yillik <span class="save-badge">-20%</span></button>
+  </div>
+
+  <div class="plans-grid">
+    <div class="plan-card">
+      <div class="plan-icon">🌱</div>
+      <div class="plan-name">Asosiy Reja</div>
+      <div class="plan-price-row">
+        <span class="plan-currency">$</span>
+        <span class="plan-amount" id="p1">19</span>
+      </div>
+      <div class="plan-period">har oyda</div>
+      <hr class="plan-divider">
+      <ul class="plan-feats">
+        <li><span class="ck">✓</span> 5 ta kursga kirish</li>
+        <li><span class="ck">✓</span> HD video darslar</li>
+        <li><span class="ck">✓</span> Sertifikat</li>
+        <li><span class="ck">✓</span> Mobil ilova</li>
+        <li class="off"><span class="cx">✗</span> Mentor qo'llab-quvvatlash</li>
+        <li class="off"><span class="cx">✗</span> Jamoaviy loyihalar</li>
+      </ul>
+      <button class="plan-btn plan-btn-ghost">Boshlash</button>
+    </div>
+
+    <div class="plan-card featured">
+      <div class="popular-label">⭐ Eng Mashhur</div>
+      <div class="plan-icon">🚀</div>
+      <div class="plan-name">Premium Reja</div>
+      <div class="plan-price-row">
+        <span class="plan-currency">$</span>
+        <span class="plan-amount" id="p2">49</span>
+      </div>
+      <div class="plan-period">har oyda</div>
+      <hr class="plan-divider">
+      <ul class="plan-feats">
+        <li><span class="ck">✓</span> Barcha kurslarga kirish</li>
+        <li><span class="ck">✓</span> 4K video darslar</li>
+        <li><span class="ck">✓</span> Sertifikat + Portfolio</li>
+        <li><span class="ck">✓</span> Mobil ilova</li>
+        <li><span class="ck">✓</span> Mentor qo'llab-quvvatlash</li>
+        <li><span class="ck">✓</span> Jamoaviy loyihalar</li>
+      </ul>
+      <button class="plan-btn plan-btn-fill">Hozir Boshlash</button>
+    </div>
+
+    <div class="plan-card">
+      <div class="plan-icon">🏢</div>
+      <div class="plan-name">Korporativ Reja</div>
+      <div class="plan-price-row">
+        <span class="plan-currency">$</span>
+        <span class="plan-amount" id="p3">199</span>
+      </div>
+      <div class="plan-period">har oyda</div>
+      <hr class="plan-divider">
+      <ul class="plan-feats">
+        <li><span class="ck">✓</span> Cheksiz foydalanuvchilar</li>
+        <li><span class="ck">✓</span> 4K video darslar</li>
+        <li><span class="ck">✓</span> Korporativ sertifikat</li>
+        <li><span class="ck">✓</span> Mobil ilova</li>
+        <li><span class="ck">✓</span> Shaxsiy mentor</li>
+        <li><span class="ck">✓</span> Maxsus kurslar yaratish</li>
+      </ul>
+      <button class="plan-btn plan-btn-ghost">Bog'lanish</button>
+    </div>
+  </div>
+</section>
+
+<!-- ===== TESTIMONIALS ===== -->
+<section class="testimonials-section" id="about">
+  <span class="section-tag">Fikrlar</span>
+  <h2 class="section-title">Talabalarimiz Nima Deydi?</h2>
+  <div class="testi-grid">
+    <div class="testi-card">
+      <div class="testi-stars">★★★★★</div>
+      <p class="testi-text">"Coursify orqali UI/UX dizayn o'rgandim va 3 oy ichida ish topdim. Kurslar sifati juda yuqori, mentor doim yordam berdi."</p>
+      <div class="testi-author">
+        <div class="testi-av">AY</div>
+        <div>
+          <div class="testi-name">Aziz Yusupov</div>
+          <div class="testi-role">UI/UX Designer @ Payme</div>
+        </div>
+      </div>
+    </div>
+    <div class="testi-card">
+      <div class="testi-stars">★★★★★</div>
+      <p class="testi-text">"Python kursini tugatgach, data analyst pozitsiyasiga yollandim. Har bir dars amaliy va tushunishga oson edi."</p>
+      <div class="testi-author">
+        <div class="testi-av" style="background:#7c3aed">NK</div>
+        <div>
+          <div class="testi-name">Nilufar Karimova</div>
+          <div class="testi-role">Data Analyst @ Uzum</div>
+        </div>
+      </div>
+    </div>
+    <div class="testi-card">
+      <div class="testi-stars">★★★★★</div>
+      <p class="testi-text">"Korporativ rejani sotib oldik va butun jamoamiz uchun o'qitish tashkil qildik. Samaradorlik 40% oshdi!"</p>
+      <div class="testi-author">
+        <div class="testi-av" style="background:#0ea5e9">JR</div>
+        <div>
+          <div class="testi-name">Jasur Rahimov</div>
+          <div class="testi-role">CTO @ MyTaxi</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== APP ===== -->
+<div class="app-section" id="app">
+  <div class="app-left">
+    <span class="section-tag">Mobil Ilova</span>
+    <h2 class="app-title">Istalgan Joydan<br>O'rganishni<br><span style="color:var(--red)">Davom Etting</span></h2>
+    <p class="app-sub">iOS va Android uchun bepul ilovamizni yuklab oling. Offline rejimda dars ko'ring, sertifikat oling va hamjamiyat bilan muloqot qiling.</p>
+    <div class="app-btns">
+      <a href="#" class="app-btn">
+        <span class="ab-ico">🍎</span>
+        <div class="ab-text">
+          <small>App Store'dan yuklab oling</small>
+          <strong>App Store</strong>
+        </div>
+      </a>
+      <a href="#" class="app-btn">
+        <span class="ab-ico">🤖</span>
+        <div class="ab-text">
+          <small>Google Play'dan yuklab oling</small>
+          <strong>Google Play</strong>
+        </div>
+      </a>
+    </div>
+  </div>
+  <div class="app-right">
+    <div class="phone-mockup pm1">
+      <div class="phone-notch"></div>
+      <div class="phone-screen">📱</div>
+    </div>
+    <div class="phone-mockup pm2">
+      <div class="phone-notch"></div>
+      <div class="phone-screen">📲</div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== FOOTER ===== -->
+<footer id="contact">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <a href="#" class="logo">Course<span>ify</span></a>
+      <p>Onlayn ta'limning kelajagini birga quraylik. Eng yaxshi o'qituvchilar bilan eng yuqori natijaga erishing.</p>
+      <div class="socials">
+        <a href="#" class="social">📘</a>
+        <a href="#" class="social">🐦</a>
+        <a href="#" class="social">📸</a>
+        <a href="#" class="social">💼</a>
+        <a href="#" class="social">▶️</a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h5>Menyu</h5>
+      <ul>
+        <li><a href="#">Bosh sahifa</a></li>
+        <li><a href="#">Kurslar</a></li>
+        <li><a href="#">Narxlar</a></li>
+        <li><a href="#">Blog</a></li>
+        <li><a href="#">Aloqa</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h5>Xizmatlar</h5>
+      <ul>
+        <li><a href="#">Online Kurslar</a></li>
+        <li><a href="#">Sertifikatlar</a></li>
+        <li><a href="#">Mentorlik</a></li>
+        <li><a href="#">Korporativ</a></li>
+        <li><a href="#">API</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h5>Platforma</h5>
+      <ul>
+        <li><a href="#">Foydalanish shartlari</a></li>
+        <li><a href="#">Maxfiylik siyosati</a></li>
+        <li><a href="#">Cookie siyosati</a></li>
+        <li><a href="#">Litsenziya</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h5>Ilova</h5>
+      <ul>
+        <li><a href="#">Google Play</a></li>
+        <li><a href="#">App Store</a></li>
+        <li><a href="#">Windows</a></li>
+        <li><a href="#">MacOS</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 Coursify. Barcha huquqlar himoyalangan.</p>
+    <div class="footer-bottom-links">
+      <a href="#">Foydalanish shartlari</a>
+      <a href="#">Maxfiylik</a>
+      <a href="#">Cookie</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
